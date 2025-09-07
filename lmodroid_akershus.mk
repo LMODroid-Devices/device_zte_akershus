@@ -8,10 +8,10 @@
 $(call inherit-product, device/zte/akershus/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/lmodroid/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions.
-PRODUCT_NAME := lineage_akershus
+PRODUCT_NAME := lmodroid_akershus
 PRODUCT_DEVICE := akershus
 PRODUCT_BRAND := ZTE
 PRODUCT_MODEL := Axon 9 Pro
