@@ -1,8 +1,11 @@
 dontaudit rild tombstone_data_file:dir search;
 dontaudit rild vendor_file:file ioctl;
 
-set_prop(rild, deviceid_prop)
+set_prop(rild, vendor_deviceid_prop)
 
 dontaudit {
   rild
 } default_prop:file r_file_perms;
+
+# Allow binder communication with qtidataservices_app
+binder_call(rild, qtidataservices_app)
